@@ -1,0 +1,6 @@
+{
+  "name": "Riya AI",
+  "description": "Riya AI - Advanced Android Voice Assistant powered by Google Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
